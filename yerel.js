@@ -1,16 +1,17 @@
 // Telefon sürümü: kayıtlar yalnızca bu telefonda (localStorage) durur, Claude ve hesap gerekmez.
 {
 window.YEREL=true;
-const KEY='ing-kayit',COL=['ogrenilen','hatalar','testler','ayar','kartlar'],L={};
+const KEY='ing-kayit',COL=['ogrenilen','hatalar','testler','ayar','kartlar','gunluk','profil','rakip'],L={};
 let D={};try{D=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 COL.forEach(c=>D[c]=D[c]||{});
 const put=()=>localStorage.setItem(KEY,JSON.stringify(D)),copy=x=>JSON.parse(JSON.stringify(x));
 const col=c=>({docs:Object.entries(D[c]||{}).map(([id,d])=>({id,data:()=>copy(d)}))}),say=c=>(L[c]||[]).forEach(f=>f(col(c)));
 const db={collection:c=>({onSnapshot(f){(L[c]=L[c]||[]).push(f);setTimeout(()=>f(col(c)))}}),
  doc:p=>{const[c,id]=p.split('/');return{
-  onSnapshot(f){setTimeout(()=>f({exists:!!D[c][id],data:()=>copy(D[c][id])}))},
-  async set(d){const o=D[c][id];D[c][id]=copy(d);try{put()}catch(e){if(o)D[c][id]=o;else delete D[c][id];throw e}say(c)},
+  onSnapshot(f){const g=()=>f({exists:!!D[c][id],data:()=>copy(D[c][id])});(L[c]=L[c]||[]).push(g);setTimeout(g)},
+  async set(d){const o=D[c][id];D[c][id]=copy(d);window.ING?.kayit?.(c,id,o,d);try{put()}catch(e){if(o)D[c][id]=o;else delete D[c][id];throw e}say(c)},
   async delete(){delete D[c][id];put();say(c)}}}};
+window.ING={db,put,D:()=>D,day(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}};
 const S=window.speechSynthesis,tts=S?{speak:(t,o)=>new Promise((ok,no)=>{S.cancel();const u=new SpeechSynthesisUtterance(t),v=S.getVoices().filter(x=>/^en/i.test(x.lang));u.lang='en-US';u.rate=o?.rate||.85;const w=v.find(x=>/US/i.test(x.lang))||v[0];if(w)u.voice=w;u.onend=ok;u.onerror=no;S.speak(u)})}:null;
 window.claude={use:async n=>n==='db'?db:n==='tts'?tts:null};
 navigator.storage?.persist?.().catch(()=>{});

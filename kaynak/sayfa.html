@@ -70,7 +70,7 @@ const byId=i=>cards.find(c=>c.id===i);
 const keep=()=>{try{localStorage.setItem('ing-taslak',JSON.stringify(S.d))}catch{}};
 const save=async(p,d)=>{if(!db){$('msg').textContent='Kayıt açılamadı. Sayfayı claude.ai içinde, oturum açıkken kullan.';return false}try{await db.doc(p).set(d);$('msg').textContent='';return true}catch{$('msg').textContent='Kaydedilemedi. Bağlantını kontrol edip yeniden dene.';return false}};
 function top(){
- const n=nToday(),T=[['bugun','Yeni fiiller'],['tekrar',`Tekrar (${due().length})`],['kelime',`Öğrendiklerim (${mine().length})`],['test','Gün sonu testi'],['hata','Hatalarım']];
+ const n=nToday(),T=[['bugun','Yeni fiiller'],['tekrar',`Tekrar (${due().length})`],['kelime',`Öğrendiklerim (${mine().length})`],['test','Gün sonu testi'],...(window.ILERLEME?[['ben','İlerlemem']]:[]),['hata','Hatalarım']];
  $('nav').innerHTML=T.map(t=>`<button data-v="${t[0]}" aria-current="${S.v===t[0]}">${t[1]}</button>`).join('');
  $('seats').innerHTML=Array.from({length:goal},(_,i)=>`<i class="${i<n?'on':''}"></i>`).join('');
  $('goal').value=goal;
@@ -208,7 +208,7 @@ function mistakes(){
  const L=Object.entries(g).sort((a,b)=>b[1].length-a[1].length);
  $('view').innerHTML=L.length?`<ul class="list">${L.map(([k,x])=>{const e=x.sort((a,b)=>b.tarih.localeCompare(a.tarih))[0];return `<li><h3>${E(k)}</h3><p>${x.length} hata</p><p class="dim">${E(e.neden)}</p><p>${E(e.tr)}</p><p lang="en" style="color:var(--bad)"><s>${E(e.yanlis)}</s></p><p lang="en" style="color:var(--ok)">${E(e.dogru)}</p></li>`}).join('')}</ul>`:'<div class="box">Yanlışların dilbilgisi konusuna göre burada toplanır. Yeni kartlar en çok zorlandığın konulara göre seçilir.</div>';
 }
-const draw=()=>{top();if(!(got.c&&got.l))return;({bugun:study,tekrar:review,kelime:()=>{$('view').innerHTML='';words()},test,hata:mistakes})[S.v]()};
+const draw=()=>{top();if(!(got.c&&got.l))return;({bugun:study,tekrar:review,kelime:()=>{$('view').innerHTML='';words()},test,ben:()=>ILERLEME($('view')),hata:mistakes})[S.v]()};
 document.addEventListener('click',async e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.v){S.v=b.dataset.v;S.rv=null;return draw()}
