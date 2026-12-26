@@ -1,0 +1,360 @@
+#have|I have two brothers.|İki erkek kardeşim var.|"Var" demek için have kullanılır; he/she/it ile has olur. Geçmişi had.
+P|Yeni bir telefonu var. (kadın)|She [has] a new phone.
+S|Dün bir toplantımız vardı.|We [had] a meeting yesterday. / Yesterday we had a meeting.
+Q|Vaktin var mı?|Do you [have] time? / Do you have any time?
+#can|I can swim.|Yüzebilirim.|can'den sonra fiil yalın gelir, to ve -s almaz. Olumsuzu cannot (can't), geçmişi could.
+M|Araba kullanabilir. (erkek)|He [can] drive. / He can drive a car.
+M|Seni duyamıyorum.|I [cannot] hear you.
+M|Bana yardım edebilir misin?|[Can] you help me?
+#like|I like this song.|Bu şarkıyı seviyorum.|like + isim ya da like + fiil-ing. "I am like" denmez; o "gibiyim" anlamına gelir.
+P|Kahveyi sever. (kadın)|She [likes] coffee.
+PN|Soğuk havayı sevmem.|I do not [like] cold weather.
+SQ|Filmi beğendin mi?|Did you [like] the movie? / Did you like the film?
+#do|I do my homework at night.|Ödevimi gece yaparım.|do: iş, ödev, spor yapmak. make: bir şey üretmek. he/she ile does, geçmişi did.
+P|Her sabah egzersiz yaparım.|I [do] exercise every morning. / Every morning I do exercise. / I do exercises every morning.
+S|İyi bir iş çıkardı. (erkek)|He [did] a good job. / He did good work.
+CQ|Ne yapıyorsun?|What are you [doing]?
+#get|I got a letter today.|Bugün bir mektup aldım.|get çok anlamlıdır: almak, elde etmek, -leşmek. get + sıfat: get tired (yorulmak). Geçmişi got.
+S|İyi bir iş buldu. (kadın)|She [got] a good job.
+C|Hava soğuyor.|It is [getting] cold. / It is getting colder.
+Q|Her gün kaç e-posta alırsın?|How many emails do you [get] every day?
+#know|I know the answer.|Cevabı biliyorum.|know durum fiilidir, -ing almaz: "I am knowing" yanlıştır. Geçmişi knew.
+PN|Onun adını bilmiyorum. (erkek)|I do not [know] his name.
+S|Gerçeği biliyorlardı.|They [knew] the truth.
+Q|Bu adamı tanıyor musun?|Do you [know] this man?
+#see|I see a light.|Bir ışık görüyorum.|see: görmek (istemeden), look: bakmak, watch: izlemek. Düzensiz: see, saw, seen.
+S|Dün onu gördüm. (kadın)|I [saw] her yesterday. / Yesterday I saw her.
+M|Denizi görebiliyoruz.|We can [see] the sea.
+F|Yarın doktoru göreceğim.|I will [see] the doctor tomorrow. / Tomorrow I will see the doctor. / I am going to see the doctor tomorrow.
+#make|She makes great cakes.|Harika kekler yapar.|make: üretmek, hazırlamak. Kalıplar: make a mistake, make coffee, make a decision. Geçmişi made.
+S|Bir hata yaptım.|I [made] a mistake.
+P|Bu fabrika ekmek yapar.|This factory [makes] bread.
+G|Kahve yapacağım.|I am going to [make] coffee. / I will make coffee. / I am going to make some coffee.
+#think|I think you are right.|Bence haklısın.|think about: hakkında düşünmek. I think: bence. Düzensiz: think, thought, thought.
+C|Seni düşünüyorum.|I am [thinking] about you. / I am thinking of you.
+S|Bunun kolay olduğunu düşündük.|We [thought] it was easy. / We thought this was easy.
+Q|Ne düşünüyorsun? (fikrin ne?)|What do you [think]?
+#want|I want a cup of tea.|Bir fincan çay istiyorum.|want + isim ya da want to + fiil. Durum fiilidir, genelde -ing almaz.
+T|Eve gitmek istiyorum.|I [want] to go home.
+P|Yeni bir araba istiyor. (erkek)|He [wants] a new car.
+SN|Seni incitmek istemedim.|I did not [want] to hurt you.
+#go|I go to work by bus.|İşe otobüsle giderim.|go to + yer; ama go home denir, to gelmez. Düzensiz: go, went, gone.
+S|Geçen yaz İzmir'e gittik.|We [went] to Izmir last summer. / Last summer we went to Izmir.
+P|Her gün işe gider. (kadın)|She [goes] to work every day. / Every day she goes to work.
+FQ|Bizimle gelecek misin? (go ile)|Will you [go] with us? / Are you going to go with us?
+#work|My father works in a bank.|Babam bir bankada çalışır.|work in/at + yer, work for + şirket. Makine için "çalışmak" da work'tür.
+P|Bir fabrikada çalışıyorum.|I [work] in a factory. / I work at a factory. / I am working in a factory.
+PN|Bu makine çalışmıyor.|This machine does not [work]. / This machine is not working.
+F|Yarın çalışmayacağım.|I will not [work] tomorrow. / I am not going to work tomorrow. / Tomorrow I will not work.
+#take|Take an umbrella.|Şemsiye al.|take: almak, götürmek; süre için de kullanılır: It takes an hour. Düzensiz: take, took, taken.
+S|Çantamı aldı. (erkek)|He [took] my bag.
+P|Bu iş iki saat sürer.|This job [takes] two hours. / This work takes two hours. / It takes two hours.
+F|Seni eve götüreceğim.|I will [take] you home. / I am going to take you home.
+#love|I love my family.|Ailemi seviyorum.|love, like'tan güçlüdür. love + isim, love + fiil-ing ya da love to + fiil.
+P|Annem çiçekleri çok sever.|My mother [loves] flowers.
+S|Eski evimizi severdik.|We [loved] our old house. / We loved our old home.
+I|Komşularını sev.|[Love] your neighbors. / Love your neighbours.
+#look|Look at the sky!|Gökyüzüne bak!|look at + şey: bakmak. look + sıfat: görünmek (You look tired).
+I|Bu resme bak.|[Look] at this picture. / Look at this photo.
+P|Yorgun görünüyorsun.|You [look] tired.
+C|Bana bakıyor. (kadın)|She is [looking] at me.
+#use|I use this app every day.|Bu uygulamayı her gün kullanırım.|use'dan sonra edat gelmez. used to + fiil ise "eskiden yapardım" demektir.
+M|Telefonunu kullanabilir miyim?|Can I [use] your phone? / May I use your phone? / Could I use your phone?
+S|Eski aletleri kullandılar.|They [used] the old tools. / They used old tools.
+H|Bu kapıyı kullanmamalısın.|You should not [use] this door. / You must not use this door.
+#come|Come to the party.|Partiye gel.|come to + yer, ama come home ve come here denir, to gelmez. Düzensiz: come, came, come.
+S|Eve geç geldi. (erkek)|He [came] home late.
+C|Misafirler geliyor.|The guests are [coming].
+FQ|Yarın gelecek misin?|Will you [come] tomorrow? / Are you coming tomorrow? / Are you going to come tomorrow?
+#find|I can't find my keys.|Anahtarlarımı bulamıyorum.|find: aradığını bulmak; look for: aramak. Düzensiz: find, found, found.
+S|Cüzdanımı buldum.|I [found] my wallet.
+M|Sorunu bulamıyoruz.|We cannot [find] the problem.
+F|Bir yol bulacaklar.|They will [find] a way. / They are going to find a way.
+#help|Can I help you?|Size yardım edebilir miyim?|help + kişi + (to) fiil: help me carry. Kişiden önce to gelmez.
+S|Bana yardım etti. (kadın)|She [helped] me.
+C|Babama yardım ediyorum.|I am [helping] my father. / I am helping my dad.
+Q|Kardeşine yardım eder misin? (genelde, erkek kardeş)|Do you [help] your brother?
+#give|Give me a chance.|Bana bir şans ver.|give + kişi + şey (give me the book) ya da give + şey + to + kişi. Düzensiz: give, gave, given.
+I|Bana kalemi ver.|[Give] me the pen. / Give the pen to me.
+S|Bize iyi tavsiyeler verdi. (erkek)|He [gave] us good advice. / He gave us some good advice.
+F|Sana bir hediye vereceğim.|I will [give] you a gift. / I will give you a present. / I am going to give you a gift.
+#must|You must stop here.|Burada durmalısın.|must + yalın fiil: güçlü zorunluluk. must not: yasak. Geçmişi had to.
+H|Şimdi gitmeliyim.|I [must] go now. / I must leave now.
+H|Burada sigara içmemelisin. (yasak)|You [must] not smoke here.
+H|Kask takmalıyız.|We [must] wear helmets. / We must wear a helmet.
+#feel|I feel tired today.|Bugün yorgun hissediyorum.|feel + sıfat: feel good. Zarf (well dışında) gelmez. Düzensiz: feel, felt, felt.
+P|Daha iyi hissediyorum.|I [feel] better. / I am feeling better.
+S|Yalnız hissetti. (kadın)|She [felt] lonely. / She felt alone.
+CQ|Nasıl hissediyorsun?|How are you [feeling]? / How do you feel?
+#put|Put your coat here.|Paltonu buraya koy.|put + şey + yer: put it on the table. Üç hâli de aynıdır: put, put, put.
+I|Kitabı masaya koy.|[Put] the book on the table. / Put the book on the desk.
+S|Anahtarları çantama koydum.|I [put] the keys in my bag. / I put the keys into my bag.
+CQ|Onu nereye koyuyorsun?|Where are you [putting] it? / Where are you putting that?
+#please|You can't please everyone.|Herkesi memnun edemezsin.|Fiil olarak please + kişi: memnun etmek. "Lütfen" anlamı ayrıdır.
+M|Herkesi memnun edemeyiz.|We cannot [please] everyone. / We cannot please everybody.
+S|Haber patronumu memnun etti.|The news [pleased] my boss.
+T|Müşterileri memnun etmek istiyoruz.|We want to [please] the customers. / We want to please our customers. / We want to please customers.
+#play|Children play in the park.|Çocuklar parkta oynar.|play + spor adı (the almaz): play football. play the + çalgı: play the piano.
+P|Piyano çalar. (kadın)|She [plays] the piano. / She plays piano.
+C|Çocuklar futbol oynuyor.|The children are [playing] football. / Children are playing football. / The children are playing soccer. / The kids are playing football.
+GQ|Bu akşam oynayacak mısın?|Are you going to [play] tonight? / Will you play tonight? / Are you going to play this evening? / Will you play this evening?
+#let|Let me help.|Yardım etmeme izin ver.|let + kişi + yalın fiil, to gelmez. Üç hâli de aynı: let, let, let. Let's: hadi yapalım.
+I|Gitmesine izin ver. (kadın)|[Let] her go.
+S|Arabasını kullanmama izin verdi. (erkek)|He [let] me use his car. / He let me drive his car.
+F|Seni düşürmeyeceğim. (düşmene izin vermeyeceğim)|I will not [let] you fall.
+#set|I set the alarm for six.|Alarmı altıya kurdum.|set: kurmak, ayarlamak; set the table: sofrayı kurmak. Üç hâli de aynı: set, set, set.
+S|Dün yeni bir hedef belirledik.|We [set] a new goal yesterday. / Yesterday we set a new goal.
+M|Alarmı kurabilir misin?|Can you [set] the alarm? / Could you set the alarm?
+H|Doğru sıcaklığı ayarlamalısın.|You must [set] the right temperature. / You should set the right temperature. / You must set the correct temperature. / You have to set the right temperature.
+#start|The film starts at nine.|Film dokuzda başlar.|start to + fiil ya da start + fiil-ing, anlam aynıdır. Saatten önce at gelir.
+E|Ders sekizde başlar.|The lesson [starts] at eight. / The class starts at eight.
+S|Yağmur yağmaya başladı.|It [started] to rain. / It started raining.
+CQ|Ne zaman başlıyoruz?|When are we [starting]? / When do we start?
+#care|I don't care.|Umurumda değil.|care about: önemsemek. care for: bakmak. Soru ve olumsuzda do kullanılır.
+P|Bizi önemser. (kadın)|She [cares] about us.
+PN|Para umurumda değil.|I do not [care] about money. / I do not care about the money.
+Q|Çevreyi önemsiyor musun?|Do you [care] about the environment?
+#change|I want to change my job.|İşimi değiştirmek istiyorum.|change + şey: değiştirmek; nesnesiz: değişmek. change your mind: fikrini değiştirmek.
+S|Fikrimi değiştirdim.|I [changed] my mind.
+C|Hava değişiyor.|The weather is [changing].
+H|Yağı değiştirmeliyiz.|We should [change] the oil. / We must change the oil. / We have to change the oil. / We need to change the oil.
+#live|They live in a small village.|Küçük bir köyde yaşıyorlar.|live in + şehir/ülke, live at + adres, live with + kişi.
+E|Bursa'da yaşıyorum.|I [live] in Bursa. / I am living in Bursa.
+S|On yıl orada yaşadık.|We [lived] there for ten years.
+Q|Nerede yaşıyorsun?|Where do you [live]?
+#read|I read before bed.|Uyumadan önce okurum.|Yazılışı üç hâlde aynıdır (read), ama geçmişi "red" diye okunur.
+C|Bir kitap okuyor. (erkek)|He is [reading] a book.
+S|Dün mesajını okudum.|I [read] your message yesterday. / Yesterday I read your message.
+H|Talimatları okumalısın.|You should [read] the instructions. / You must read the instructions. / You have to read the instructions.
+#mean|What does this word mean?|Bu kelime ne demek?|"What means...?" yanlıştır; What does ... mean? denir. Düzensiz: mean, meant, meant.
+P|Bu işaret tehlike anlamına gelir.|This sign [means] danger.
+SN|Bunu demek istemedim.|I did not [mean] that. / I did not mean it. / I did not mean this.
+Q|Ne demek istiyorsun?|What do you [mean]?
+#support|My friends support me.|Arkadaşlarım beni destekler.|support + kişi/fikir/takım, edat almaz.
+P|Bu takımı destekliyorum.|I [support] this team.
+S|Ailem beni destekledi.|My family [supported] me.
+F|Seni her zaman destekleyeceğiz.|We will always [support] you.
+#tell|Tell me the truth.|Bana gerçeği söyle.|tell + kişi + söz (tell me). say'den farklı olarak kişi hemen arkasından gelir. Düzensiz: tell, told, told.
+S|Bana bir hikâye anlattı. (kadın)|She [told] me a story.
+IN|Kimseye söyleme.|Do not [tell] anyone. / Do not tell anybody.
+M|Bana saati söyleyebilir misin?|Can you [tell] me the time? / Could you tell me the time?
+#stop|Stop the machine!|Makineyi durdur!|stop + fiil-ing: yapmayı bırakmak. stop to + fiil: yapmak için durmak.
+S|Sigarayı bıraktım. (içmeyi)|I [stopped] smoking.
+P|Otobüs burada durur.|The bus [stops] here.
+H|Şimdi durmalıyız.|We must [stop] now. / We should stop now. / We have to stop now.
+#water|I water the plants on Sundays.|Pazar günleri bitkileri sularım.|water isim olarak "su", fiil olarak "sulamak"tır.
+P|Her sabah çiçekleri sular. (kadın)|She [waters] the flowers every morning. / Every morning she waters the flowers.
+SN|Bahçeyi sulamadım.|I did not [water] the garden.
+I|Lütfen bitkileri sula.|Please [water] the plants. / Water the plants, please.
+#call|Call me later.|Beni sonra ara.|call + kişi: telefonla aramak; to gelmez. Eşya aramak look for'dur.
+F|Seni yarın arayacağım.|I will [call] you tomorrow. / I am going to call you tomorrow. / Tomorrow I will call you.
+S|Polisi aradılar.|They [called] the police.
+HN|Onu gece aramamalısın. (erkek)|You should not [call] him at night. / You must not call him at night.
+#try|Try this soup.|Bu çorbayı dene.|try + isim: denemek. try to + fiil: yapmaya çalışmak. y düşer: tries, tried.
+T|Uyumaya çalışıyorum.|I am [trying] to sleep.
+S|Her şeyi denedik.|We [tried] everything.
+I|Tekrar dene.|[Try] again.
+#run|I run every morning.|Her sabah koşarım.|run: koşmak; makine veya işletme için çalıştırmak. Düzensiz: run, ran, run.
+S|Eve koştu. (kadın)|She [ran] home. / She ran to the house.
+C|Çocuklar koşuyor.|The children are [running]. / The kids are running.
+M|Ne kadar hızlı koşabilirsin?|How fast can you [run]?
+#open|Open the window, please.|Pencereyi aç lütfen.|open: kapı, kutu, dosya açmak. Elektrikli cihazlar için turn on denir.
+I|Kapıyı aç.|[Open] the door.
+P|Mağaza dokuzda açılır.|The store [opens] at nine. / The shop opens at nine.
+S|Mektubu açtım.|I [opened] the letter.
+#thank|I thank you for your help.|Yardımın için teşekkür ederim.|thank + kişi + for + isim ya da fiil-ing.
+E|Yardımın için teşekkür ederim. (tam cümle, I ile)|I [thank] you for your help.
+S|Herkese teşekkür etti. (erkek)|He [thanked] everyone. / He thanked everybody.
+H|Ona teşekkür etmeliyiz. (kadın)|We should [thank] her. / We must thank her. / We have to thank her.
+#hope|I hope you like it.|Umarım beğenirsin.|hope to + fiil ya da hope + cümle. "Umarım" cümlesinde sonraki fiil çoğu zaman geniş zamandır.
+P|Umarım iyisindir.|I [hope] you are well. / I hope you are fine. / I hope you are good. / I hope you are ok.
+T|Yakında seni görmeyi umuyorum.|I [hope] to see you soon.
+S|En iyisini umduk.|We [hoped] for the best.
+#book|I want to book a room.|Bir oda ayırtmak istiyorum.|book isim olarak "kitap", fiil olarak "rezervasyon yapmak"tır.
+S|Bir otel odası ayırttık.|We [booked] a hotel room.
+G|Bileti bugün ayırtacağım.|I am going to [book] the ticket today. / I will book the ticket today. / I am going to book a ticket today.
+M|Bir masa ayırtabilir miyim?|Can I [book] a table? / Could I book a table? / May I book a table?
+#mind|Do you mind the noise?|Gürültü seni rahatsız ediyor mu?|mind + fiil-ing. Do you mind sorusuna "No" demek "sakıncası yok" demektir.
+PN|Beklemek benim için sorun değil.|I do not [mind] waiting.
+Q|Kapıyı kapatmamın sakıncası var mı?|Do you [mind] if I close the door? / Would you mind if I closed the door? / Do you mind me closing the door?
+PN|Soğuk onu rahatsız etmez. (erkek)|He does not [mind] the cold.
+#become|She wants to become a doctor.|Doktor olmak istiyor.|become + isim/sıfat: olmak. Meslekte a/an unutulmaz. Düzensiz: become, became, become.
+S|Kardeşim mühendis oldu. (erkek)|My brother [became] an engineer.
+F|Çok ünlü olacaksın.|You will [become] very famous. / You are going to become very famous.
+C|İş zorlaşıyor.|The work is [becoming] difficult. / The job is becoming difficult. / The work is becoming harder. / The job is becoming harder.
+#control|This button controls the speed.|Bu düğme hızı kontrol eder.|control: yönetmek, hükmetmek. "Kontrol etmek, bakmak" anlamı check'tir. Geçmişi controlled.
+P|Bilgisayar sıcaklığı kontrol eder. (yönetir)|The computer [controls] the temperature.
+MN|Öfkesini kontrol edemiyor. (erkek)|He cannot [control] his anger.
+S|Kral orduyu yönetti.|The king [controlled] the army.
+#pay|I pay the rent every month.|Her ay kirayı öderim.|pay for + şey: parasını ödemek. pay the bill/rent: for gelmez. Düzensiz: pay, paid, paid.
+S|Faturayı ödedim.|I [paid] the bill.
+E|Yemeğin parasını kim ödedi?|Who [paid] for the meal? / Who paid for the food? / Who paid for the dinner?
+F|Sana yarın ödeyeceğiz.|We will [pay] you tomorrow. / We are going to pay you tomorrow. / Tomorrow we will pay you.
+#remember|I remember that day.|O günü hatırlıyorum.|remember to + fiil: yapmayı unutmamak. remember + fiil-ing: yaptığını hatırlamak.
+PN|Adını hatırlamıyorum. (senin)|I do not [remember] your name. / I cannot remember your name.
+Q|Beni hatırlıyor musun?|Do you [remember] me?
+S|Şifreyi hatırladı. (kadın)|She [remembered] the password.
+#hit|The ball hit the window.|Top pencereye çarptı.|Üç hâli de aynıdır: hit, hit, hit. -ing alırken t iki tane olur: hitting.
+S|Araba bir ağaca çarptı.|The car [hit] a tree.
+IN|Kardeşine vurma. (erkek)|Do not [hit] your brother.
+C|Biri topa vuruyor.|Someone is [hitting] the ball. / Somebody is hitting the ball.
+#understand|I understand you.|Seni anlıyorum.|Durum fiilidir, -ing almaz. Düzensiz: understand, understood, understood.
+PN|Soruyu anlamıyorum.|I do not [understand] the question.
+S|Her şeyi anladık.|We [understood] everything.
+M|Beni anlayabiliyor musun?|Can you [understand] me?
+#close|Close your eyes.|Gözlerini kapat.|close: kapı, dükkân, göz kapatmak. Cihaz kapatmak turn off'tur. Geçmişi closed.
+I|Lütfen pencereyi kapat.|Please [close] the window. / Close the window, please.
+P|Banka beşte kapanır.|The bank [closes] at five.
+S|Dükkânı erken kapattılar.|They [closed] the shop early. / They closed the store early.
+#move|Don't move!|Kıpırdama!|move: hareket etmek, yerini değiştirmek. move to + yer: taşınmak.
+S|Ankara'ya taşındılar.|They [moved] to Ankara.
+M|Bu masayı taşıyabilir misin? (yerini değiştir)|Can you [move] this table? / Could you move this table? / Can you move this desk?
+C|Tren hareket ediyor.|The train is [moving].
+#cause|Smoking causes disease.|Sigara hastalığa neden olur.|cause + isim: neden olmak. Türkçedeki "-e" ekine kanıp to koyma.
+S|Yağmur bir kazaya neden oldu.|The rain [caused] an accident.
+P|Kirli su hastalığa neden olur.|Dirty water [causes] disease. / Dirty water causes illness.
+SQ|Bu sorun neden oldu? (Bu soruna ne neden oldu?)|What [caused] this problem?
+#ask|Ask your teacher.|Öğretmenine sor.|ask + kişi: birine sormak (to gelmez). ask for: istemek.
+S|Bana bir soru sordu. (erkek)|He [asked] me a question.
+M|Sana bir şey sorabilir miyim?|Can I [ask] you something? / May I ask you something? / Could I ask you something?
+I|Doktora sor.|[Ask] the doctor. / Ask a doctor.
+#leave|I leave home at seven.|Evden yedide çıkarım.|leave + yer: ayrılmak (from gelmez). leave for + yer: -e doğru yola çıkmak. Düzensiz: leave, left, left.
+S|Telefonumu evde bıraktım.|I [left] my phone at home.
+P|Tren altıda kalkar.|The train [leaves] at six.
+IN|Beni yalnız bırakma.|Do not [leave] me alone.
+#watch|We watch TV in the evening.|Akşamları televizyon izleriz.|watch: hareket eden bir şeyi izlemek. -ch ile bittiği için watches olur.
+C|Bir dizi izliyorum. (series ile)|I am [watching] a series. / I am watching a TV series.
+P|Her gece haberleri izler. (kadın)|She [watches] the news every night. / Every night she watches the news.
+SQ|Dün gece maçı izledin mi?|Did you [watch] the match last night? / Did you watch the game last night?
+#stay|Stay here, please.|Burada kal lütfen.|stay at + otel/ev, stay with + kişi, stay + sıfat: stay calm.
+S|Bir otelde kaldık.|We [stayed] at a hotel. / We stayed in a hotel.
+I|Sakin ol. (sakin kal)|[Stay] calm.
+FQ|Ne kadar kalacaksın? (süre)|How long will you [stay]? / How long are you going to stay? / How long are you staying?
+#buy|I buy bread every day.|Her gün ekmek alırım.|buy + kişi + şey: buy me a coffee. Düzensiz: buy, bought, bought.
+S|Yeni ayakkabılar aldım.|I [bought] new shoes. / I bought some new shoes.
+G|Bir ev alacaklar.|They are going to [buy] a house. / They will buy a house.
+CQ|Ne alıyorsun? (satın)|What are you [buying]?
+#deal|I can deal with it.|Bununla başa çıkabilirim.|Neredeyse hep deal with + sorun/kişi biçiminde kullanılır. Düzensiz: deal, dealt, dealt.
+E|Bu sorunla ben ilgilenirim. (will ile)|I will [deal] with this problem. / I will deal with the problem.
+P|Her gün müşterilerle ilgilenir. (kadın)|She [deals] with customers every day. / Every day she deals with customers.
+S|Durumla hızlıca ilgilendik.|We [dealt] with the situation quickly. / We quickly dealt with the situation.
+#report|Report the problem to me.|Sorunu bana bildir.|report + şey + to + kişi. Düzenlidir: reported.
+S|Arızayı müdüre bildirdim. (fault ile)|I [reported] the fault to the manager. / I reported the fault to my manager.
+H|Her kazayı bildirmelisin.|You must [report] every accident. / You should report every accident. / You have to report every accident.
+SQ|Hatayı bildirdiler mi?|Did they [report] the error? / Did they report the mistake?
+#turn|Turn left here.|Buradan sola dön.|turn left/right: to gelmez. turn + renk/sıfat: -leşmek (turn red).
+I|Köşede sağa dön.|[Turn] right at the corner. / At the corner, turn right.
+S|Yapraklar sarardı. (sarıya döndü)|The leaves [turned] yellow.
+P|Tekerlek yavaşça döner.|The wheel [turns] slowly.
+#check|Check your answers.|Cevaplarını kontrol et.|check: bakıp doğrulamak. control'den farklıdır; Türkçedeki "kontrol etmek" çoğu zaman check'tir.
+P|Her sabah makineleri kontrol ederiz.|We [check] the machines every morning. / Every morning we check the machines.
+S|Yağı kontrol etti. (erkek)|He [checked] the oil.
+M|Şunu kontrol edebilir misin?|Can you [check] this? / Could you check this? / Can you check that? / Could you check that?
+#act|Don't act like a child.|Çocuk gibi davranma.|act like + isim, act + zarf ya da act strange. act in a film: filmde oynamak.
+C|Bugün garip davranıyor. (kadın)|She is [acting] strange today. / She is acting strangely today. / Today she is acting strange.
+H|Hızlı hareket etmeliyiz. (act ile)|We must [act] quickly. / We must act fast. / We should act quickly. / We have to act quickly. / We have to act fast. / We should act fast.
+S|O filmde oynadı. (erkek)|He [acted] in that movie. / He acted in that film.
+#plan|We plan our work on Mondays.|İşimizi pazartesileri planlarız.|plan to + fiil: yapmayı planlamak. n iki tane olur: planned, planning.
+T|Taşınmayı planlıyorum.|I am [planning] to move. / I plan to move.
+S|Her şeyi planladık.|We [planned] everything.
+Q|Haftanı planlar mısın? (genelde)|Do you [plan] your week?
+#bring|Bring your friends.|Arkadaşlarını getir.|bring: buraya getirmek; take: oraya götürmek. Düzensiz: bring, brought, brought.
+I|Bana bir bardak su getir.|[Bring] me a glass of water.
+S|Bize yemek getirdi. (kadın)|She [brought] us food. / She brought us some food.
+F|Yarın belgeleri getireceğim.|I will [bring] the documents tomorrow. / I am going to bring the documents tomorrow. / Tomorrow I will bring the documents.
+#meet|Nice to meet you.|Tanıştığıma memnun oldum.|meet + kişi, "with" gerekmez. Düzensiz: meet, met, met.
+S|Eşimle üniversitede tanıştım. (wife)|I [met] my wife at university. / I met my wife at the university. / I met my wife in university.
+F|Seni istasyonda karşılayacağız. (meet ile)|We will [meet] you at the station. / We are going to meet you at the station.
+Q|Nerede buluşuyoruz? (şu an planlıyoruz)|Where are we [meeting]? / Where do we meet?
+#type|I can type very fast.|Klavyede çok hızlı yazabilirim.|type: klavyeyle yazmak; write: genel olarak yazmak.
+C|Bir rapor yazıyor. (klavyede, erkek)|He is [typing] a report.
+I|Şifreni buraya yaz.|[Type] your password here.
+S|Mesajı yazdım ama göndermedim.|I [typed] the message but I did not send it. / I typed the message but did not send it.
+#study|I study English every night.|Her gece İngilizce çalışırım.|study: ders çalışmak, okumak (üniversitede). İşte çalışmak work'tür. y düşer: studies, studied.
+P|Kızım tıp okuyor. (medicine)|My daughter [studies] medicine. / My daughter is studying medicine.
+S|Sınav için çalıştık.|We [studied] for the exam. / We studied for the test.
+H|Daha fazla çalışmalısın. (ders)|You should [study] more. / You must study more. / You have to study more. / You need to study more.
+#clear|Clear the table, please.|Masayı topla lütfen.|clear: üstündekileri kaldırıp boşaltmak. clean: kirini temizlemek.
+I|Yolu aç! (boşalt)|[Clear] the way! / Clear the road!
+S|İşçiler karı temizledi.|The workers [cleared] the snow. / Workers cleared the snow.
+C|Masayı topluyorum.|I am [clearing] the table.
+#cost|This bag costs a lot.|Bu çanta çok pahalı.|Özne eşyadır: It costs 10 dollars. Üç hâli de aynı: cost, cost, cost.
+P|Bu telefon çok pahalıya mal olur. (a lot of money)|This phone [costs] a lot of money. / This phone costs a lot.
+Q|Bu ne kadar? (cost ile)|How much does this [cost]? / How much does it cost?
+S|Onarım yüz dolar tuttu.|The repair [cost] one hundred dollars. / The repair cost a hundred dollars. / The repair cost 100 dollars.
+#cut|Cut the bread.|Ekmeği kes.|Üç hâli de aynıdır: cut, cut, cut. -ing alırken cutting.
+S|Parmağımı kestim.|I [cut] my finger.
+P|Bu makine hamuru keser.|This machine [cuts] the dough. / This machine cuts dough.
+C|Kâğıdı kesiyor. (kadın)|She is [cutting] the paper. / She is cutting paper.
+#fight|They always fight.|Hep kavga ederler.|fight with/against + kişi, fight for + amaç, fight about + konu. Düzensiz: fight, fought, fought.
+E|Özgürlük için savaştılar.|They [fought] for freedom.
+C|Köpekler kavga ediyor.|The dogs are [fighting].
+IN|Kardeşinle kavga etme. (kız)|Do not [fight] with your sister.
+#hear|I hear music.|Müzik duyuyorum.|hear: istemeden duymak; listen to: dikkatle dinlemek. Düzensiz: hear, heard, heard.
+S|Bir ses duydum. (noise)|I [heard] a noise.
+M|Beni duyabiliyor musun?|Can you [hear] me?
+SQ|Haberi duydun mu?|Did you [hear] the news? / Have you heard the news?
+#rest|I rest on Sundays.|Pazarları dinlenirim.|rest fiil olarak "dinlenmek", the rest ise "geri kalan" demektir.
+H|Biraz dinlenmelisin.|You should [rest] a little. / You must rest a little. / You should rest a bit. / You need to rest a little. / You should rest for a while.
+C|Bebek dinleniyor.|The baby is [resting].
+S|Öğle yemeğinden sonra dinlendik.|We [rested] after lunch. / After lunch we rested.
+#miss|I miss my old friends.|Eski arkadaşlarımı özlüyorum.|miss: özlemek ya da kaçırmak (otobüs, fırsat). -ss ile bittiği için misses.
+P|Seni özlüyorum.|I [miss] you.
+S|Otobüsü kaçırdık.|We [missed] the bus.
+IN|Bu fırsatı kaçırma.|Do not [miss] this chance. / Do not miss this opportunity.
+#include|The price includes breakfast.|Fiyata kahvaltı dahildir.|Özne bütündür, nesne parçadır. Durum fiilidir, genelde -ing almaz.
+P|Fiyat vergiyi içerir.|The price [includes] tax. / The price includes the tax.
+SN|Adımı listeye eklemediler. (include ile)|They did not [include] my name in the list. / They did not include my name on the list.
+Q|Bu, nakliyeyi içeriyor mu? (transport)|Does this [include] transport? / Does it include transport?
+#share|We share a room.|Bir odayı paylaşıyoruz.|share + şey + with + kişi.
+E|Yemeğini benimle paylaştı. (erkek)|He [shared] his food with me. / He shared his meal with me.
+M|Bu fotoğrafı paylaşabilir miyim?|Can I [share] this photo? / May I share this photo? / Could I share this photo? / Can I share this picture?
+P|Bir ofisi paylaşıyorlar.|They [share] an office.
+#lead|She leads a big team.|Büyük bir ekibi yönetiyor.|lead to: -e yol açmak, -e götürmek. Düzensiz: lead, led, led.
+E|Bu yol köye çıkar.|This road [leads] to the village.
+S|Bizi zafere taşıdı. (kadın, victory)|She [led] us to victory.
+F|Ekibi kim yönetecek?|Who will [lead] the team? / Who is going to lead the team?
+#happen|What happened?|Ne oldu?|Öznesi olaydır. What happened? sorusunda did kullanılmaz.
+S|Kaza dün oldu.|The accident [happened] yesterday.
+C|Burada ne oluyor?|What is [happening] here?
+F|Bu bir daha olmayacak.|This will not [happen] again. / It will not happen again.
+#hold|Hold my hand.|Elimi tut.|hold: elinde tutmak; toplantı için "düzenlemek". Düzensiz: hold, held, held.
+C|Bebeği tutuyor. (kadın)|She is [holding] the baby.
+S|Elimi tuttu. (erkek)|He [held] my hand.
+M|Çantamı tutabilir misin?|Can you [hold] my bag? / Could you hold my bag?
+#return|I return home at six.|Eve altıda dönerim.|return to + yer (ama return home). return + şey: geri vermek. return back denmez.
+S|Dün Türkiye'ye döndüler.|They [returned] to Turkey yesterday. / Yesterday they returned to Turkey. / They returned to Türkiye yesterday.
+H|Kitabı geri vermelisin.|You must [return] the book. / You should return the book. / You have to return the book.
+F|Yakında döneceğim.|I will [return] soon. / I am going to return soon.
+#sense|Dogs can sense fear.|Köpekler korkuyu sezebilir.|sense: hissedip sezmek; feel'den daha çok "algılamak" anlamı taşır.
+S|Bir tehlike sezdim. (a danger yerine danger)|I [sensed] danger.
+M|Hayvanlar depremi sezebilir. (earthquakes)|Animals can [sense] earthquakes. / Animals can sense an earthquake.
+P|Bu cihaz ısıyı algılar.|This device [senses] heat.
+#view|You can view the file here.|Dosyayı burada görüntüleyebilirsin.|view: ekranda ya da resmî biçimde bakmak. Günlük bakmak look at'tir.
+S|Binlerce kişi videoyu izledi. (view ile)|Thousands of people [viewed] the video.
+M|Raporu çevrim içi görüntüleyebilirsin.|You can [view] the report online.
+T|Evi görmek istiyoruz. (view ile)|We want to [view] the house.
+#break|Be careful, don't break it.|Dikkat et, kırma.|break: kırmak, kırılmak; break a rule: kural çiğnemek. Düzensiz: break, broke, broken.
+S|Bardağı kırdım.|I [broke] the glass.
+IN|Kuralları çiğneme.|Do not [break] the rules.
+P|Bu makine sık sık bozulur. (sadece break)|This machine often [breaks]. / This machine breaks often.
+#wish|I wish you good luck.|Sana iyi şanslar dilerim.|wish + kişi + şey: dilemek. I wish + geçmiş zaman: keşke. -sh ile bittiği için wishes.
+P|Sana mutluluklar dilerim. (happiness)|I [wish] you happiness.
+O|Keşke bir arabam olsa.|I [wish] I had a car.
+S|Bize iyi şanslar diledi. (kadın)|She [wished] us good luck. / She wished us luck.
+#answer|Answer the phone, please.|Telefona cevap ver lütfen.|answer + şey/kişi: to gelmez (answer me). İsim olarak: the answer to.
+I|Soruma cevap ver.|[Answer] my question.
+SN|Telefona cevap vermedi. (erkek)|He did not [answer] the phone. / He did not answer the call.
+F|E-postanı yarın cevaplayacağım.|I will [answer] your email tomorrow. / I am going to answer your email tomorrow. / Tomorrow I will answer your email.
+#guess|Guess who came.|Bil bakalım kim geldi.|guess: bilmeden tahmin etmek. Konuşmada I guess: sanırım. guesses, guessed.
+M|Yaşımı tahmin edebilir misin?|Can you [guess] my age? / Could you guess my age?
+S|Doğru tahmin ettin. (right)|You [guessed] right. / You guessed correctly. / You guessed it right.
+P|Sanırım haklısın. (guess ile)|I [guess] you are right.
+#learn|I learn new words every day.|Her gün yeni kelimeler öğrenirim.|learn to + fiil: yapmayı öğrenmek. Haber öğrenmek find out'tur.
+C|İngilizce öğreniyorum.|I am [learning] English.
+T|Yüzmeyi geçen yaz öğrendi. (kadın)|She [learned] to swim last summer. / Last summer she learned to swim. / She learnt to swim last summer. / She learned how to swim last summer.
+F|Hatalarından ders alacaksın. (will ile)|You will [learn] from your mistakes.
+#design|He designs machines.|Makine tasarlar.|design: tasarlamak; g okunmaz. İsim hâli de design'dır.
+S|Bu parçayı ben tasarladım.|I [designed] this part. / I designed this piece.
+C|Yeni bir hazne tasarlıyoruz. (tank)|We are [designing] a new tank.
+SQ|Bu köprüyü kim tasarladı?|Who [designed] this bridge?
