@@ -1,7 +1,7 @@
 // Telefon sürümü: kayıtlar yalnızca bu telefonda (localStorage) durur, Claude ve hesap gerekmez.
 {
 window.YEREL=true;
-const KEY='ing-kayit',COL=['ogrenilen','hatalar','testler','ayar','kartlar','gunluk','profil','rakip'],L={};
+const KEY='ing-kayit',COL=['ogrenilen','hatalar','testler','ayar','kartlar','gunluk','profil'],L={};
 let D={};try{D=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 COL.forEach(c=>D[c]=D[c]||{});
 const put=()=>localStorage.setItem(KEY,JSON.stringify(D)),copy=x=>JSON.parse(JSON.stringify(x));
