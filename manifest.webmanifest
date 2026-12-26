@@ -1,0 +1,30 @@
+{
+ "name": "İngilizce öğretmeni",
+ "short_name": "İngilizce",
+ "description": "Fiil kartları, cümle çevirisi ve gün sonu testi.",
+ "lang": "tr",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#3b0a1b",
+ "theme_color": "#3b0a1b",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+// İnternetsiz açılış: önce ağdan en yenisi, 3 saniyede gelmezse telefondaki kopya.
+const V='ingilizce-3d43aee7c5',F=["./", "index.html", "yerel.js", "kelimeler.json", "kartlar.json", "hikaye.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-180.png", "barlow-latin-ext-400-normal.woff2", "barlow-latin-400-normal.woff2", "barlow-latin-ext-500-normal.woff2", "barlow-latin-500-normal.woff2", "barlow-latin-ext-600-normal.woff2", "barlow-latin-600-normal.woff2", "barlow-semi-condensed-latin-ext-700-normal.woff2", "barlow-semi-condensed-latin-700-normal.woff2"];
+self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('ingilizce-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin)return;
+ const hit=()=>caches.open(V).then(c=>c.match(r,{ignoreSearch:true}));
+ if(/\.(woff2|png)$/.test(u.pathname))return e.respondWith(hit().then(x=>x||fetch(r)));
+ e.respondWith((async()=>{const net=fetch(r,{cache:'no-cache'}).then(x=>{if(x.ok){const y=x.clone();e.waitUntil(caches.open(V).then(c=>c.put(r,y)))}return x});net.catch(()=>{});
+  try{return await Promise.race([net,new Promise((_,n)=>setTimeout(()=>n(Error('yavaş')),3000))])}catch{return await hit()||(r.mode==='navigate'&&await caches.open(V).then(c=>c.match('index.html')))||net}})())});
